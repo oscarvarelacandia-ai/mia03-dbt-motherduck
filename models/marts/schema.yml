@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: mart_pokemon_summary
+    description: "Tabla final de Pokémon con métricas físicas convertidas y categorizadas"
+    columns:
+      - name: pokemon_id
+        tests:
+          - unique
+          - not_null
+      - name: pokemon_name
+        tests:
+          - not_null
+
+  - name: mart_nasa_apod_summary
+    description: "Tabla agregada mensual de publicaciones NASA APOD"
+    columns:
+      - name: total_posts
+        tests:
+          - not_null

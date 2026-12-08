@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: airbyte_raw
+    database: airbyte_curso
+    schema: main
+    tables:
+      - name: pokemon
+        description: "Tabla cruda de Pokémon extraída con Airbyte"
+      - name: nasa_apod
+        description: "Tabla cruda de NASA Astronomy Picture of the Day extraída con Airbyte"
