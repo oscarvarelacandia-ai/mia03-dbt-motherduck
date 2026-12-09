@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_pokemon
+    description: Modelo de staging con datos normalizados de Pokemon desde Airbyte
+    columns:
+      - name: pokemon_id
+        description: Identificador unico del Pokemon
+      - name: pokemon_name
+        description: Nombre del Pokemon
+      - name: base_experience
+        description: Experiencia base del Pokemon
+      - name: height
+        description: Altura en decimetros segun fuente cruda
+      - name: weight
+        description: Peso en hectogramos segun fuente cruda
+      - name: is_default
+        description: Indica si es la forma por defecto del Pokemon
+      - name: extracted_at
+        description: Marca de tiempo de extraccion en Airbyte
+
+  - name: stg_nasa_apod
+    description: Modelo de staging con publicaciones de NASA APOD tipadas desde Airbyte
+    columns:
+      - name: apod_date
+        description: Fecha de publicacion de la imagen o contenido APOD
+      - name: title
+        description: Titulo de la publicacion APOD
+      - name: media_type
+        description: Tipo de medio (por ejemplo image o video)
+      - name: url
+        description: URL principal del recurso
+      - name: hdurl
+        description: URL en alta definicion cuando existe
+      - name: copyright
+        description: Propietario o autor del contenido
+      - name: extracted_at
+        description: Marca de tiempo de extraccion en Airbyte

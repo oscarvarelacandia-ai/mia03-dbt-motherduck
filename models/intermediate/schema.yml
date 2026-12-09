@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: int_pokemon_metrics
+    description: Modelo intermedio con metricas fisicas convertidas y clasificacion de peso de Pokemon
+    columns:
+      - name: pokemon_id
+        description: Identificador unico del Pokemon
+      - name: pokemon_name
+        description: Nombre del Pokemon
+      - name: height_meters
+        description: Altura convertida a metros
+      - name: weight_kg
+        description: Peso convertido a kilogramos
+      - name: bmi_index
+        description: Indice de masa fisica calculado
+      - name: weight_category
+        description: Categoria de peso derivada
+
+  - name: int_nasa_apod_enriched
+    description: Modelo intermedio de NASA APOD enriquecido con campos de fecha y longitud de explicacion
+    columns:
+      - name: apod_date
+        description: Fecha de publicacion APOD
+      - name: apod_year
+        description: Ano extraido de la fecha de publicacion
+      - name: apod_month
+        description: Mes extraido de la fecha de publicacion
+      - name: media_type
+        description: Tipo de medio de la publicacion
+      - name: copyright_owner
+        description: Autor o propietario normalizado
+      - name: has_hd_version
+        description: Indica si dispone de version en alta definicion
+      - name: explanation_length_chars
+        description: Cantidad de caracteres del texto explicativo
