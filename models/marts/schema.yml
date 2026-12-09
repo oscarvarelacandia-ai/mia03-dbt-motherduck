@@ -2,19 +2,47 @@ version: 2
 
 models:
   - name: mart_pokemon_summary
-    description: "Tabla final de Pokémon con métricas físicas convertidas y categorizadas"
+    description: Tabla final de Pokemon con metricas fisicas convertidas y categorizadas
+    tests:
+      - dbt_expectations.expect_table_row_count_to_be_between:
+          arguments:
+            min_value: 1
+            max_value: 5000
     columns:
       - name: pokemon_id
-        tests:
+        description: Identificador unico del Pokemon
+        data_tests:
           - unique
           - not_null
       - name: pokemon_name
-        tests:
+        description: Nombre del Pokemon
+        data_tests:
           - not_null
-
+      - name: height_meters
+        description: Altura convertida a metros
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0.01
+                max_value: 100.0
+      - name: weight_category
+        description: Categoria de peso derivada
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [Ligero, Mediano, Pesado]
   - name: mart_nasa_apod_summary
-    description: "Tabla agregada mensual de publicaciones NASA APOD"
+    description: Tabla agregada mensual de publicaciones NASA APOD
     columns:
+      - name: apod_year
+        description: Ano de la publicacion APOD
+        data_tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 1995
+                max_value: 2030
       - name: total_posts
-        tests:
+        description: Cantidad total de publicaciones en el grupo
+        data_tests:
           - not_null
