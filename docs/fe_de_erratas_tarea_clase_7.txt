@@ -4,6 +4,9 @@ Asignatura / Módulo: Clase 7: Orquestación y Visualización (dataintc26g1)
 Docente: Prof. Rodrigo Parra
 Estudiante: Oscar Varela
 Documento asociado: Informe Final de Entrega - Tarea Clase 7 (4).pdf
+Repositorio Git: https://github.com/oscarvarelacandia-ai/mia03-dbt-motherduck
+Rama y commits de rectificación: main (a4de8ba, af2434e)
+
 
 Observaciones menores de forma y maquetación identificadas tras la exportación a PDF
 (no afectan el cumplimiento técnico ni la validez de las evidencias):
