@@ -1,0 +1,28 @@
+FE DE ERRATAS — TAREA CLASE 7
+Maestría en Inteligencia Artificial y Análisis de Datos (MIAYAD) — Cohorte 2026
+Asignatura / Módulo: Clase 7: Orquestación y Visualización (dataintc26g1)
+Docente: Prof. Rodrigo Parra
+Estudiante: Oscar Varela
+Documento asociado: Informe Final de Entrega - Tarea Clase 7 (4).pdf
+
+Observaciones menores de forma y maquetación identificadas tras la exportación a PDF
+(no afectan el cumplimiento técnico ni la validez de las evidencias):
+
+1. Matriz de cumplimiento (Página 1, fila 4):
+   - Dice: "4. Metabase (25 gráficos y 2 filtros)".
+   - Debe decir: "4. Metabase (5 gráficos y 2 filtros)".
+   - Respaldo: El tablero "Tarea 7 - NASA APOD" contiene 5 visualizaciones (KPI total,
+     registros por fecha, registros por tipo de medio, registros por autor y tabla de
+     detalle) y 2 filtros activos reflejados en la URL.
+
+2. Repetición de párrafos y duplicación visual en la exportación (Páginas 2–3 y 5–7):
+   - Durante el renderizado automático del PDF se repitieron algunos párrafos de
+     contexto (contingencia del túnel temporal MySQL maven_fuzzy_factory y autorización
+     docente para continuar con la fuente nasa_apod) y se generaron miniaturas o vistas
+     duplicadas junto a las figuras principales.
+   - Respaldo: La trazabilidad técnica y las capturas originales (01a, 02, 03b y 04c,
+     además del respaldo de contingencia) mantienen intacta la evidencia del pipeline
+     Airbyte -> MotherDuck, dbt (17/17 PASS), Prefect (Completed) y Metabase.
+
+Nota de seguridad: No se incluyen credenciales ni archivos .env reales; el respaldo de
+configuración se limita a la plantilla .env.example.
